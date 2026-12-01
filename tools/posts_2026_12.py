@@ -18,7 +18,8 @@ dict(slug="alle-altersvorsorgedepot", date="2026-12-01", tag=ALLE,
   ("Plus Steuervorteil", "Je nach Einkommen gibt es über das Finanzamt zusätzlich Geld zurück."),
  ],
  dis=STD + " Geldanlagen sind mit Risiken verbunden.",
- story="Ab 01.01. kommt das <em>Altersvorsorgedepot</em>", story_sub="Die neue geförderte Altersvorsorge.",
+ story="Ab 01.01. kommt das <em>Altersvorsorgedepot</em>",
+ reel_hook="Ab 01.01. ändert sich deine <em>Altersvorsorge</em>", story_sub="Die neue geförderte Altersvorsorge.",
  caption="""Ab dem 01.01.2027 ändert sich die geförderte Altersvorsorge in Deutschland – und das betrifft fast jeden. 📈
 
 Das Altersvorsorgedepot ist beschlossen und löst die Riester-Rente für neue Verträge ab. Die wichtigsten Punkte:
